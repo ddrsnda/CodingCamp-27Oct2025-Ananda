@@ -32,9 +32,10 @@ function deleteToDo() {
 }
 });
 }
+// Filter to-dos by due date
 function filterToDos() {
     const filterbtn = document.getElementById('Filter-due-date');
-    const filtercontainer = document.getElementById('Filter-Container');
+    const filtercontainer = document.getElementById('filter-container');
     filterbtn.addEventListener('click', function() {
 
         // Clear previous filter options
