@@ -26,6 +26,13 @@ function addToDo() {
 // Delete all to-dos
 function deleteToDo() {
     document.getElementById('Clear-Tasks').addEventListener('click', function() {
+        
+        // Check if there are tasks to clear
+        if (toDoList.length === 0) {
+            alert('No tasks to clear.');
+            return;
+        }
+        // Confirm before clearing
     if (confirm('Are you sure you want to clear all tasks?')) {
         toDoList = [];
         renderTodos();
