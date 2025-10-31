@@ -3,21 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>To-Do List Website - Ananda</title>
+
 <!-- CSS External File Link -->
     <link rel="stylesheet" href="css/style.css">
+
+<!-- Tailwind CSS CDN Link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
 
-<!-- Heade Content -->
-    <header></header>
+<!-- Header Content -->
+<header class="text-center my-4">
+    <h1 class="text-2xl font-bold">TO-DO LIST</h1>
+</header>
        
 <!-- Main  Content -->
-    <main></main>
+    <main>
+        <!-- Form Section -->
+        <section>
+            <form>
+                <!-- To-do input -->
+                <input class="border p-2 rounded" type="text" id="To-do-Input" placeholder="Add a new task">
+
+                <!-- To-do date input -->
+                <input class="border p-2 rounded" type="date" id="To-do-Date" placeholder="Enter due date">
+
+                <!-- Add Button -->
+            <button class="border p-2 rounded bg-green-600 text-white" type="button" onclick="addToDo();" 
+            id="add-todo-btn">Add
+        
+            </button>
+
+            </form>
+             
+        </section>
+
+        <!-- Action Section -->
+         <section class="flex justify-between my-4">
+
+            <!-- Filter Options -->
+            <button id="Filter-due-date" class="bg-blue-600 text-white p-2 rounded" onclick="filterToDos();">Filter</button>
+            <div id="filter-container" class="mt-2"></div>
+
+            <!-- Clear All Button -->
+            <button id="Clear-Tasks" class="bg-red-600 text-white p-2 rounded" type="button" onclick="deleteToDo();">Clear All</button>
+
+            </section>
+         
+        <!-- To-do List Section -->
+         <section>
+            <ul id="To-do-List">
+                <!-- todo items will be dynamically added here -->
+                <li>No to-do items</li>
+            </ul>
+                
+         </section>
+        
+    </main>
 
     <!-- Footer Content -->
-    <footer></footer>
+    <footer class="text-center my-4">
+        <p>&copy; 2025 To-Do List Website - Ananda</p>
+    </footer>
         
     <!-- JavaScript External File Link -->
     <script src="js/script.js"></script>
